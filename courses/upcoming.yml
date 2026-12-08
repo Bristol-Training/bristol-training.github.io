@@ -13,223 +13,230 @@
 #   note: 
 
 
-- course: Introduction to Command Line Interface
-  type: Training course
-  date: Tue 22 September 2026
-  time: 1-4pm
-  location: Online
-  course_link: https://bristol-training.github.io/intro-cli
-  registration_link: 
-  note: Closed
-
-- course: "Harnessing AI"
-  type: Training course
-  date: Thu 24 September 2026
-  time: 11am-1pm
-  location: Online
-  course_link: https://bristol-training.github.io/harnessing-ai/
-  registration_link: 
-  note: Closed
-
-- course: "Lunch & Learn: Installing Python on your computer"
+- course: Lunch & Learn
   type: Lunch & Learn
-  date: Mon 28 September 2026
-  time: noon-1pm
+  date: Mon 1 February 2027
+  time: noon - 1pm
   location: Online
-  course_link: https://bristol-training.github.io/installing-python-uv/
-  registration_link:
-  note: Closed
+  course_link: 
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to Command Line Interface 
+  type: Training course
+  date: Wed 3 February 2027
+  time: 2pm - 4pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/intro-cli/
+  registration_link: 
+  note: Booking open soon
 
 - course: Introduction to Python (Part 1)
   type: Training course
-  date: Tue 29 September 2026
-  time: 1-4pm
-  location: Online
+  date: Fri 5 February 2027
+  time: 10am - 1pm
+  location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-python-1/
   registration_link:
-  note: Closed
-
-- course: Data Hazards
-  type: Training course
-  date: Thu 1 October 2026
-  time: 11am-1pm
-  location: Online
-  course_link: 
-  registration_link: 
-  note: Closed
-
-#- course: drop in
-#  type: Support Clinic
-#  date: Mon 5 October 2026
-#  time: noon-1pm
-#  location: Online
-#  course_link:
-#  join_link: https://teams.microsoft.com/meet/373339470732474?p=dclHNp7AxamVt36Siu
-#  registration_link:
-#  note:
-
-
-- course: Introduction to Python (Part 2)
-  type: Training course
-  date: Tue 6 October 2026
-  time: 1-4pm
-  location: Online
-  course_link: https://bristol-training.github.io/intro-python-2/
-  registration_link: 
-  note: Closed
-
-- course: Introduction to version control with Git and GitHub
-  type: Training course
-  date: Thu 8 October 2026
-  time: 11am-1pm
-  location: Online
-  course_link: https://bristol-training.github.io/ukrn-intro-git-github/
-  registration_link:
-  note: Closed
-
-- course: Introduction to Data Analysis in Python (Part 1)
-  type: Training course
-  date: Tue 13 October 2026
-  time: 1-4pm
-  location: Online
-  course_link: https://bristol-training.github.io/data-analysis-python-1/
-  registration_link: 
-  note: Closed
-
-- course: Introduction to HPC (Slurm & resources)
-  type: Training course
-  date: Thu 15 October 2026
-  time: 11am-1pm
-  location: Online
-  course_link: https://bristol-training.github.io/intro-hpc/
-  registration_link: 
-  note: Closed
-
-- course: Introduction to Data Analysis in Python (Part 2)
-  type: Training course
-  date: Tue 20 October 2026
-  time: 1-4pm
-  location: Online
-  course_link: https://bristol-training.github.io/data-analysis-python-2/
-  registration_link:
-  note: Closed
-
-- course: Best Practices in Software Engineering
-  type: Training course
-  date: Thu 22 October 2026
-  time: 11am-1pm
-  location: Online
-  course_link: https://bristol-training.github.io/best-practices-software-engineering/
-  registration_link:
-  note: Closed 
+  note: Booking open soon
 
 - course: Harnessing AI
   type: Training course
-  date: Thu 22 Oct 2026
-  time: 2-4pm
+  date: Mon 8 February 2027
+  time: 10am - noon
   location: Online
   course_link: 
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: Introduction to R (part 1)
+- course: Introduction to Python (Part 2)
   type: Training course
-  date: Mon 26 October 2026
-  time: 1-4pm
+  date: Tue 9 February 2027
+  time: 1pm-4pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/intro-python-2/
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to version control with Git and GitHub
+  type: Training course
+  date: Thu 11 February 2027
+  time: 11am-1pm
+  location: Queens Building
+  course_link: https://bristol-training.github.io/ukrn-intro-git-github/
+  registration_link:
+  note: Booking open soon
+
+- course: Lunch & Learn
+  type: Lunch & Learn
+  date: Mon 15 February 2027
+  time: noon - 1pm
   location: Online
+  course_link: 
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to Data Analysis in Python (Part 1)
+  type: Training course
+  date: Tue 16 February 2027
+  time: 1pm-4pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/data-analysis-python-1/
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to HPC (Slurm & resources)
+  type: Training course
+  date: Fri 19 February 2027
+  time: 11am-1pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/intro-hpc/
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to R
+  type: Training course
+  date: Mon 22 February 2027
+  time: 10am-1pm
+  location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-r-1/
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: Data Analysis in R (part 2)
+- course: Data Analysis in R
   type: Training course
-  date: Thu 29 October 2026
-  time: 11am-1pm
-  location: Online
+  date: Thur 25 February 2027
+  time: 10am-noon & 1-3pm
+  location: Queens Building
   course_link: https://bristol-training.github.io/intro-data-analysis-r/
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: Introduction to AI (Neural Networks)
-  type: Training course
-  date: Tue 3 November 2026
-  time: 1-4pm
+- course: Lunch & Learn
+  type: Lunch & Learn
+  date: Mon 1 March 2027
+  time: noon - 1pm
   location: Online
-  course_link: https://bristol-training.github.io/intro-to-ai/
+  course_link: 
   registration_link: 
-  note: Closed
+  note: Booking open soon
+
+- course: Introduction to Data Analysis in Python (Part 2)
+  type: Training course
+  date: Tue 2 March 2027
+  time: 1pm-4pm
+  location: PGR Hub, Senate House 
+  course_link: https://bristol-training.github.io/data-analysis-python-2/
+  registration_link:
+  note: Booking open soon
+
+- course: Harnessing AI
+  type: Training course
+  date: Fri 5 March 2027
+  time: 10am - noon
+  location: Online
+  course_link: 
+  registration_link: 
+  note: Booking open soon
+
+- course: Best Practices in Software Engineering
+  type: Training course
+  date: Wed 10 March 2027
+  time: 1pm-3pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/best-practices-software-engineering/
+  registration_link:
+  note: Booking open soon 
 
 - course: Advanced Git & GitHub
   type: Training course
-  date: Thu 5 November 2026
+  date: Fri 12 March 2027
   time: 11am-1pm
-  location: Online
+  location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/advanced-git/
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: Support Clinic
-  type: drop in
-  date: Mon 9 November 2026
-  time: noon-1pm
+- course: Lunch & Learn
+  type: Lunch & Learn
+  date: Mon 15 March 2027
+  time: noon - 1pm
   location: Online
-  course_link:
-  join_link: 
-#  registration_link:
-  note: Closed
+  course_link: 
+  registration_link: 
+  note: Booking open soon
+
+- course: Introduction to AI (Neural Networks)
+  type: Training course
+  date: Tue 16 March 2027
+  time: 1pm-4pm
+  location: PGR Hub, Senate House
+  course_link: https://bristol-training.github.io/intro-to-ai/
+  registration_link: 
+  note: Booking open soon
 
 - course: "HPC for AI: training a computer vision model on Isambard-AI"
   type: Training course
-  date: Tue 10 November 2026
-  time: 1-4pm
-  location: Online
+  date: Wed 17 March 2027
+  time: 2pm-4pm
+  location: Queens Building
   course_link: https://bristol-training.github.io/hpc-for-ai-1/
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: "Lunch & Learn: Introduction to SQL"
+- course: Lunch & Learn
   type: Lunch & Learn
-  date: Mon 16 November 2026
+  date: Mon 12 April 2027
   time: noon-1pm
   location: Online
   course_link:
   join_link: 
   registration_link: 
-  note: Closed
-
-- course: Harnessing AI 
-  type: Training course
-  date: Thu 19 November 2026
-  time: 11am-1pm
-  location: Online
-  course_link: https://bristol-training.github.io/harnessing-ai-bio/
-  registration_link:
-  note: Closed
+  note: Booking open soon
 
 - course: "HPC for AI: fine-tuning large language models on Isambard-AI"
   type: Training course
-  date: Tue 24 November 2026
-  time: 1-4pm
-  location: Online
+  date: Tue 13 April 2027
+  time: 1pm-4pm
+  location: Queens Building
   course_link: https://bristol-training.github.io/hpc-for-ai-2/
   registration_link: 
-  note: Closed
+  note: Booking open soon
 
-- course: Reproducible Research
+  - course: Harnessing AI
   type: Training course
-  date: Thu 26 November 2026
+  date: Thu 15 April 2027
+  time: 2pm-4pm
+  location: Online
+  course_link: 
+  registration_link: 
+  note: Booking open soon
+
+- course: "Geospatial Python: Mapping Health Data"
+  type: Training course
+  date: Wed 21 April 2027
+  time: 1pm-4pm
+  location: Queens Building
+  course_link: https://bristol-training.github.io/geospatial-python/
+  registration_link: 
+  note: Booking open soon
+
+- course: Reproducible Computational Research
+  type: Training course
+  date: Thu 22 April 2027
   time: 11am-1pm
   location: Online
   course_link: https://bristol-training.github.io/reproducible-research/
   registration_link:
-  note: Closed
+  note: Booking open soon
 
-- course: "Geospatial Python: Mapping Health Data"
-  type: Training course
-  date: Tue 1 December 2026
-  time: 1-4pm
+- course: Lunch & Learn
+  type: Lunch & Learn
+  date: Mon 26 April 2027
+  time: noon-1pm
   location: Online
-  course_link: https://bristol-training.github.io/geospatial-python/
+  course_link:
+  join_link: 
   registration_link: 
-  note: Closed
+  note: Booking open soon
   
