@@ -35,7 +35,7 @@
   type: Training course
   date: Fri 5 February 2027
   time: 10am-1pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/intro-python-1/
   registration_link:
   note: TBC
@@ -53,7 +53,7 @@
   type: Training course
   date: Tue 9 February 2027
   time: 1pm-4pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/intro-python-2/
   registration_link: 
   note: TBC
@@ -80,7 +80,7 @@
   type: Training course
   date: Tue 16 February 2027
   time: 1pm-4pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/data-analysis-python-1/
   registration_link: 
   note: TBC
@@ -89,7 +89,7 @@
   type: Training course
   date: Fri 19 February 2027
   time: 11am-1pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/intro-hpc/
   registration_link: 
   note: TBC
@@ -98,7 +98,7 @@
   type: Training course
   date: Mon 22 February 2027
   time: 10am-1pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/intro-r-1/
   registration_link: 
   note: TBC
@@ -125,7 +125,7 @@
   type: Training course
   date: Tue 2 March 2027
   time: 1pm-4pm
-  location: PGR Hub, Senate House 
+  location: PGR Hub Senate House 
   course_link: https://bristol-training.github.io/data-analysis-python-2/
   registration_link:
   note: TBC
@@ -143,7 +143,7 @@
   type: Training course
   date: Wed 10 March 2027
   time: 1pm-3pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/best-practices-software-engineering/
   registration_link:
   note: TBC
@@ -152,7 +152,7 @@
   type: Training course
   date: Fri 12 March 2027
   time: 11am-1pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/advanced-git/
   registration_link: 
   note: TBC
@@ -170,7 +170,7 @@
   type: Training course
   date: Tue 16 March 2027
   time: 1pm-4pm
-  location: PGR Hub, Senate House
+  location: PGR Hub Senate House
   course_link: https://bristol-training.github.io/intro-to-ai/
   registration_link: 
   note: TBC
