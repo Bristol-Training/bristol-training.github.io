@@ -29,7 +29,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-cli/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to Python (Part 1)
   type: Training course
@@ -38,7 +38,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-python-1/
   registration_link:
-  note: TBC
+  note: Booking open soon
 
 - course: Harnessing AI
   type: Training course
@@ -47,7 +47,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to Python (Part 2)
   type: Training course
@@ -56,7 +56,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-python-2/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to version control with Git and GitHub
   type: Training course
@@ -65,7 +65,7 @@
   location: Queens Building
   course_link: https://bristol-training.github.io/ukrn-intro-git-github/
   registration_link:
-  note: TBC
+  note: Booking open soon
 
 - course: Lunch & Learn
   type: Lunch & Learn
@@ -74,7 +74,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to Data Analysis in Python (Part 1)
   type: Training course
@@ -83,7 +83,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/data-analysis-python-1/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to HPC (Slurm & resources)
   type: Training course
@@ -92,7 +92,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-hpc/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to R
   type: Training course
@@ -101,7 +101,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-r-1/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Data Analysis in R
   type: Training course
@@ -110,7 +110,7 @@
   location: Queens Building
   course_link: https://bristol-training.github.io/intro-data-analysis-r/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Lunch & Learn
   type: Lunch & Learn
@@ -119,7 +119,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to Data Analysis in Python (Part 2)
   type: Training course
@@ -128,7 +128,7 @@
   location: PGR Hub, Senate House 
   course_link: https://bristol-training.github.io/data-analysis-python-2/
   registration_link:
-  note: TBC
+  note: Booking open soon
 
 - course: Harnessing AI
   type: Training course
@@ -137,7 +137,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Best Practices in Software Engineering
   type: Training course
@@ -146,7 +146,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/best-practices-software-engineering/
   registration_link:
-  note: TBC
+  note: Booking open soon
 
 - course: Advanced Git & GitHub
   type: Training course
@@ -155,7 +155,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/advanced-git/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Lunch & Learn
   type: Lunch & Learn
@@ -164,7 +164,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Introduction to AI (Neural Networks)
   type: Training course
@@ -173,7 +173,7 @@
   location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/intro-to-ai/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: "HPC for AI: training a computer vision model on Isambard-AI"
   type: Training course
@@ -182,7 +182,7 @@
   location: Queens Building
   course_link: https://bristol-training.github.io/hpc-for-ai-1/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Lunch & Learn
   type: Lunch & Learn
@@ -192,7 +192,7 @@
   course_link:
   join_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: "HPC for AI: fine-tuning large language models on Isambard-AI"
   type: Training course
@@ -201,7 +201,7 @@
   location: Queens Building
   course_link: https://bristol-training.github.io/hpc-for-ai-2/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Harnessing AI
   type: Training course
@@ -210,7 +210,7 @@
   location: Online
   course_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: "Geospatial Python: Mapping Health Data"
   type: Training course
@@ -219,16 +219,16 @@
   location: Queens Building
   course_link: https://bristol-training.github.io/geospatial-python/
   registration_link: 
-  note: TBC
+  note: Booking open soon
 
 - course: Reproducible Computational Research
   type: Training course
   date: Thu 22 April 2027
   time: 11am-1pm
-  location: Online
+  location: PGR Hub, Senate House
   course_link: https://bristol-training.github.io/reproducible-research/
   registration_link:
-  note: TBC
+  note: Booking open soon
 
 - course: Lunch & Learn
   type: Lunch & Learn
@@ -238,5 +238,13 @@
   course_link:
   join_link: 
   registration_link: 
-  note: TBC
+  note: Booking open soon
   
+- course: GitHub Project Management
+  type: Training course
+  date: Wed 28 April 2027
+  time: 10am-1pm
+  location: Queens Building
+  course_link:
+  registration_link:
+  note: Booking open soon
