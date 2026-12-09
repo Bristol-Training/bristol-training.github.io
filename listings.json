@@ -1,6 +1,14 @@
 [
   {
-    "listing": "/lunch-and-learn.html",
+    "listing": "/index.html",
+    "items": [
+      "/upcoming.html",
+      "/courses.html",
+      "/mailing-list.html"
+    ]
+  },
+  {
+    "listing": "/upcoming.html",
     "items": []
   },
   {
@@ -8,15 +16,7 @@
     "items": []
   },
   {
-    "listing": "/upcoming.html",
+    "listing": "/lunch-and-learn.html",
     "items": []
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/upcoming.html",
-      "/courses.html",
-      "/mailing-list.html"
-    ]
   }
 ]
